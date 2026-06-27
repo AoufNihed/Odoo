@@ -1,0 +1,3 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_app_one_model_a,app_one.model_a,model_app_one_model_a,base.group_user,1,1,1,1
+access_app_one_model_b,app_one.model_b,model_app_one_model_b,base.group_user,1,1,1,1

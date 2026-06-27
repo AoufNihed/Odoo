@@ -1,0 +1,162 @@
+2026-06-20 16:46:55,473 24536 INFO ? odoo: Odoo version 17.0 
+2026-06-20 16:46:55,473 24536 INFO ? odoo: Using configuration file at C:\Users\Dell\Desktop\Odoo\odoo.conf 
+2026-06-20 16:46:55,473 24536 INFO ? odoo: addons paths: ['C:\\Users\\Dell\\Desktop\\Odoo\\odoo\\odoo\\addons', 'c:\\users\\dell\\appdata\\local\\openerp s.a\\odoo\\addons\\17.0', 'c:\\users\\dell\\desktop\\odoo\\odoo\\addons', 'c:\\users\\dell\\desktop\\odoo\\odoo\\odoo\\addons'] 
+2026-06-20 16:46:55,473 24536 INFO ? odoo: database: odoo@127.0.0.1:5432 
+2026-06-20 16:46:56,166 24536 INFO ? odoo.addons.base.models.ir_actions_report: You need Wkhtmltopdf to print a pdf version of the reports. 
+2026-06-20 16:46:56,564 24536 INFO nihed odoo.modules.loading: init db 
+2026-06-20 16:46:58,568 24536 INFO nihed odoo.modules.loading: loading 1 modules... 
+2026-06-20 16:46:58,569 24536 INFO nihed odoo.modules.loading: Loading module base (1/1) 
+2026-06-20 16:46:58,595 24536 INFO nihed odoo.modules.registry: module base: creating or updating database tables 
+2026-06-20 16:46:59,106 24536 INFO nihed odoo.models: Prepare computation of ir.module.module.menus_by_module 
+2026-06-20 16:46:59,107 24536 INFO nihed odoo.models: Prepare computation of ir.module.module.reports_by_module 
+2026-06-20 16:46:59,107 24536 INFO nihed odoo.models: Prepare computation of ir.module.module.views_by_module 
+2026-06-20 16:46:59,296 24536 INFO nihed odoo.models: Prepare computation of res.partner.user_id 
+2026-06-20 16:46:59,296 24536 INFO nihed odoo.models: Prepare computation of res.partner.commercial_partner_id 
+2026-06-20 16:46:59,296 24536 INFO nihed odoo.models: Prepare computation of res.partner.complete_name 
+2026-06-20 16:46:59,296 24536 INFO nihed odoo.models: Prepare computation of res.partner.company_registry 
+2026-06-20 16:46:59,296 24536 INFO nihed odoo.models: Prepare computation of res.partner.commercial_company_name 
+2026-06-20 16:46:59,296 24536 INFO nihed odoo.models: Prepare computation of res.partner.partner_share 
+2026-06-20 16:46:59,367 24536 INFO nihed odoo.models: Prepare computation of res.currency.decimal_places 
+2026-06-20 16:46:59,409 24536 INFO nihed odoo.models: Prepare computation of res.company.uses_default_logo 
+2026-06-20 16:46:59,409 24536 INFO nihed odoo.models: Prepare computation of res.company.logo_web 
+2026-06-20 16:46:59,412 24536 INFO nihed odoo.models: Computing parent_path for table res_company... 
+2026-06-20 16:46:59,455 24536 INFO nihed odoo.models: Prepare computation of res.users.signature 
+2026-06-20 16:46:59,455 24536 INFO nihed odoo.models: Prepare computation of res.users.share 
+2026-06-20 16:47:02,073 24536 INFO nihed odoo.modules.loading: loading base/data/res_bank.xml 
+2026-06-20 16:47:02,082 24536 INFO nihed odoo.modules.loading: loading base/data/res.lang.csv 
+2026-06-20 16:47:02,123 24536 INFO nihed odoo.modules.loading: loading base/data/res_lang_data.xml 
+2026-06-20 16:47:02,163 24536 INFO nihed odoo.modules.loading: loading base/data/res_partner_data.xml 
+2026-06-20 16:47:02,239 24536 INFO nihed odoo.modules.loading: loading base/data/res_currency_data.xml 
+2026-06-20 16:47:02,955 24536 INFO nihed odoo.modules.loading: loading base/data/res_company_data.xml 
+2026-06-20 16:47:02,969 24536 INFO nihed odoo.modules.loading: loading base/data/res_users_data.xml 
+2026-06-20 16:47:04,618 24536 INFO nihed odoo.modules.loading: loading base/data/report_paperformat_data.xml 
+2026-06-20 16:47:04,633 24536 INFO nihed odoo.modules.loading: loading base/data/res_country_data.xml 
+2026-06-20 16:47:05,200 24536 INFO nihed odoo.modules.loading: loading base/data/ir_demo_data.xml 
+2026-06-20 16:47:05,213 24536 INFO nihed odoo.modules.loading: loading base/security/base_groups.xml 
+2026-06-20 16:47:05,550 24536 INFO nihed odoo.modules.loading: loading base/security/base_security.xml 
+2026-06-20 16:47:05,714 24536 INFO nihed odoo.modules.loading: loading base/views/base_menus.xml 
+2026-06-20 16:47:05,814 24536 INFO nihed odoo.modules.loading: loading base/views/decimal_precision_views.xml 
+2026-06-20 16:47:05,834 24536 INFO nihed odoo.modules.loading: loading base/views/res_config_views.xml 
+2026-06-20 16:47:05,842 24536 INFO nihed odoo.modules.loading: loading base/data/res.country.state.csv 
+2026-06-20 16:47:06,460 24536 INFO nihed odoo.modules.loading: loading base/views/ir_actions_views.xml 
+2026-06-20 16:47:06,611 24536 INFO nihed odoo.modules.loading: loading base/views/ir_asset_views.xml 
+2026-06-20 16:47:06,630 24536 INFO nihed odoo.modules.loading: loading base/views/ir_config_parameter_views.xml 
+2026-06-20 16:47:06,649 24536 INFO nihed odoo.modules.loading: loading base/views/ir_cron_views.xml 
+2026-06-20 16:47:06,679 24536 INFO nihed odoo.modules.loading: loading base/views/ir_cron_trigger_views.xml 
+2026-06-20 16:47:06,698 24536 INFO nihed odoo.modules.loading: loading base/views/ir_filters_views.xml 
+2026-06-20 16:47:06,719 24536 INFO nihed odoo.modules.loading: loading base/views/ir_mail_server_views.xml 
+2026-06-20 16:47:06,741 24536 INFO nihed odoo.modules.loading: loading base/views/ir_model_views.xml 
+2026-06-20 16:47:06,928 24536 INFO nihed odoo.modules.loading: loading base/views/ir_attachment_views.xml 
+2026-06-20 16:47:06,956 24536 INFO nihed odoo.modules.loading: loading base/views/ir_rule_views.xml 
+2026-06-20 16:47:06,989 24536 INFO nihed odoo.modules.loading: loading base/views/ir_sequence_views.xml 
+2026-06-20 16:47:07,011 24536 INFO nihed odoo.modules.loading: loading base/views/ir_ui_menu_views.xml 
+2026-06-20 16:47:07,031 24536 INFO nihed odoo.modules.loading: loading base/views/ir_ui_view_views.xml 
+2026-06-20 16:47:07,081 24536 INFO nihed odoo.modules.loading: loading base/views/ir_default_views.xml 
+2026-06-20 16:47:07,101 24536 INFO nihed odoo.modules.loading: loading base/data/ir_cron_data.xml 
+2026-06-20 16:47:07,114 24536 INFO nihed odoo.modules.loading: loading base/report/ir_model_report.xml 
+2026-06-20 16:47:07,119 24536 INFO nihed odoo.modules.loading: loading base/report/ir_model_templates.xml 
+2026-06-20 16:47:07,127 24536 INFO nihed odoo.modules.loading: loading base/views/ir_logging_views.xml 
+2026-06-20 16:47:07,147 24536 INFO nihed odoo.modules.loading: loading base/views/ir_qweb_widget_templates.xml 
+2026-06-20 16:47:07,159 24536 INFO nihed odoo.modules.loading: loading base/views/ir_module_views.xml 
+2026-06-20 16:47:07,213 24536 INFO nihed odoo.modules.loading: loading base/data/ir_module_category_data.xml 
+2026-06-20 16:47:07,307 24536 INFO nihed odoo.modules.loading: loading base/data/ir_module_module.xml 
+2026-06-20 16:47:07,384 24536 INFO nihed odoo.modules.loading: loading base/report/ir_module_reports.xml 
+2026-06-20 16:47:07,389 24536 INFO nihed odoo.modules.loading: loading base/report/ir_module_report_templates.xml 
+2026-06-20 16:47:07,395 24536 INFO nihed odoo.modules.loading: loading base/wizard/base_module_update_views.xml 
+2026-06-20 16:47:07,409 24536 INFO nihed odoo.modules.loading: loading base/wizard/base_language_install_views.xml 
+2026-06-20 16:47:07,423 24536 INFO nihed odoo.modules.loading: loading base/wizard/base_import_language_views.xml 
+2026-06-20 16:47:07,436 24536 INFO nihed odoo.modules.loading: loading base/wizard/base_module_upgrade_views.xml 
+2026-06-20 16:47:07,457 24536 INFO nihed odoo.modules.loading: loading base/wizard/base_module_uninstall_views.xml 
+2026-06-20 16:47:07,464 24536 INFO nihed odoo.modules.loading: loading base/wizard/base_export_language_views.xml 
+2026-06-20 16:47:07,477 24536 INFO nihed odoo.modules.loading: loading base/wizard/base_partner_merge_views.xml 
+2026-06-20 16:47:07,491 24536 INFO nihed odoo.modules.loading: loading base/data/ir_demo_failure_data.xml 
+2026-06-20 16:47:07,506 24536 INFO nihed odoo.modules.loading: loading base/views/ir_profile_views.xml 
+2026-06-20 16:47:07,542 24536 INFO nihed odoo.modules.loading: loading base/views/res_company_views.xml 
+2026-06-20 16:47:07,569 24536 INFO nihed odoo.modules.loading: loading base/views/res_lang_views.xml 
+2026-06-20 16:47:07,592 24536 INFO nihed odoo.modules.loading: loading base/views/res_partner_views.xml 
+2026-06-20 16:47:07,702 24536 INFO nihed odoo.modules.loading: loading base/views/res_bank_views.xml 
+2026-06-20 16:47:07,741 24536 INFO nihed odoo.modules.loading: loading base/views/res_country_views.xml 
+2026-06-20 16:47:07,785 24536 INFO nihed odoo.modules.loading: loading base/views/res_currency_views.xml 
+2026-06-20 16:47:07,833 24536 INFO nihed odoo.modules.loading: loading base/views/res_users_views.xml 
+2026-06-20 16:47:07,961 24536 INFO nihed odoo.modules.loading: loading base/views/res_users_identitycheck_views.xml 
+2026-06-20 16:47:07,970 24536 INFO nihed odoo.modules.loading: loading base/views/ir_property_views.xml 
+2026-06-20 16:47:07,989 24536 INFO nihed odoo.modules.loading: loading base/views/res_config_settings_views.xml 
+2026-06-20 16:47:07,996 24536 INFO nihed odoo.modules.loading: loading base/views/report_paperformat_views.xml 
+2026-06-20 16:47:08,025 24536 INFO nihed odoo.modules.loading: loading base/security/ir.model.access.csv 
+2026-06-20 16:47:08,264 24536 INFO nihed odoo.modules.loading: Module base loaded in 9.70s, 7944 queries (+7944 other) 
+2026-06-20 16:47:08,264 24536 INFO nihed odoo.modules.loading: 1 modules loaded in 9.70s, 7944 queries (+7944 extra) 
+2026-06-20 16:47:08,284 24536 INFO nihed odoo.modules.loading: updating modules list 
+2026-06-20 16:47:08,288 24536 INFO nihed odoo.addons.base.models.ir_module: ALLOW access to module.update_list on [] to user __system__ #1 via n/a 
+2026-06-20 16:47:09,233 24536 INFO nihed odoo.modules.loading: loading 11 modules... 
+2026-06-20 16:47:09,233 24536 INFO nihed odoo.modules.loading: Loading module web (2/11) 
+2026-06-20 16:47:09,254 24536 INFO nihed odoo.modules.registry: module web: creating or updating database tables 
+2026-06-20 16:47:09,978 24536 INFO nihed odoo.modules.loading: loading web/security/ir.model.access.csv 
+2026-06-20 16:47:10,012 24536 INFO nihed odoo.modules.loading: loading web/views/webclient_templates.xml 
+2026-06-20 16:47:10,083 24536 INFO nihed odoo.modules.loading: loading web/views/report_templates.xml 
+2026-06-20 16:47:10,160 24536 INFO nihed odoo.modules.loading: loading web/views/base_document_layout_views.xml 
+2026-06-20 16:47:10,187 24536 INFO nihed odoo.modules.loading: loading web/views/partner_view.xml 
+2026-06-20 16:47:10,194 24536 INFO nihed odoo.modules.loading: loading web/views/speedscope_template.xml 
+2026-06-20 16:47:10,200 24536 INFO nihed odoo.modules.loading: loading web/views/neutralize_views.xml 
+2026-06-20 16:47:10,206 24536 INFO nihed odoo.modules.loading: loading web/data/ir_attachment.xml 
+2026-06-20 16:47:10,213 24536 INFO nihed odoo.modules.loading: loading web/data/report_layout.xml 
+2026-06-20 16:47:10,276 24536 INFO nihed odoo.modules.loading: Module web loaded in 1.04s, 996 queries (+996 other) 
+2026-06-20 16:47:10,276 24536 INFO nihed odoo.modules.loading: Loading module auth_totp (3/11) 
+2026-06-20 16:47:10,336 24536 INFO nihed odoo.modules.registry: module auth_totp: creating or updating database tables 
+2026-06-20 16:47:10,407 24536 INFO nihed odoo.modules.loading: loading auth_totp/security/security.xml 
+2026-06-20 16:47:10,441 24536 INFO nihed odoo.modules.loading: loading auth_totp/security/ir.model.access.csv 
+2026-06-20 16:47:10,452 24536 INFO nihed odoo.modules.loading: loading auth_totp/data/ir_action_data.xml 
+2026-06-20 16:47:10,460 24536 INFO nihed odoo.modules.loading: loading auth_totp/views/res_users_views.xml 
+2026-06-20 16:47:10,485 24536 INFO nihed odoo.modules.loading: loading auth_totp/views/templates.xml 
+2026-06-20 16:47:10,490 24536 INFO nihed odoo.modules.loading: loading auth_totp/wizard/auth_totp_wizard_views.xml 
+2026-06-20 16:47:10,520 24536 INFO nihed odoo.modules.loading: Module auth_totp loaded in 0.24s, 179 queries (+179 other) 
+2026-06-20 16:47:10,520 24536 INFO nihed odoo.modules.loading: Loading module base_import (4/11) 
+2026-06-20 16:47:10,567 24536 INFO nihed odoo.modules.registry: module base_import: creating or updating database tables 
+2026-06-20 16:47:11,214 24536 INFO nihed odoo.modules.loading: loading base_import/security/ir.model.access.csv 
+2026-06-20 16:47:11,236 24536 INFO nihed odoo.modules.loading: Module base_import loaded in 0.72s, 808 queries (+808 other) 
+2026-06-20 16:47:11,236 24536 INFO nihed odoo.modules.loading: Loading module base_import_module (5/11) 
+2026-06-20 16:47:11,277 24536 INFO nihed odoo.modules.registry: module base_import_module: creating or updating database tables 
+2026-06-20 16:47:11,375 24536 INFO nihed odoo.modules.loading: loading base_import_module/security/ir.model.access.csv 
+2026-06-20 16:47:11,387 24536 INFO nihed odoo.modules.loading: loading base_import_module/views/base_import_module_view.xml 
+2026-06-20 16:47:11,427 24536 INFO nihed odoo.modules.loading: loading base_import_module/views/ir_module_views.xml 
+2026-06-20 16:47:11,502 24536 INFO nihed odoo.modules.loading: Module base_import_module loaded in 0.27s, 154 queries (+154 other) 
+2026-06-20 16:47:11,502 24536 INFO nihed odoo.modules.loading: Loading module base_setup (6/11) 
+2026-06-20 16:47:11,544 24536 INFO nihed odoo.modules.registry: module base_setup: creating or updating database tables 
+2026-06-20 16:47:11,646 24536 INFO nihed odoo.modules.loading: loading base_setup/data/base_setup_data.xml 
+2026-06-20 16:47:11,652 24536 INFO nihed odoo.modules.loading: loading base_setup/views/res_config_settings_views.xml 
+2026-06-20 16:47:11,685 24536 INFO nihed odoo.modules.loading: loading base_setup/views/res_partner_views.xml 
+2026-06-20 16:47:11,708 24536 INFO nihed odoo.modules.loading: Module base_setup loaded in 0.21s, 143 queries (+143 other) 
+2026-06-20 16:47:11,708 24536 INFO nihed odoo.modules.loading: Loading module bus (7/11) 
+2026-06-20 16:47:11,784 24536 INFO nihed odoo.modules.registry: module bus: creating or updating database tables 
+2026-06-20 16:47:11,882 24536 INFO nihed odoo.modules.loading: loading bus/security/ir.model.access.csv 
+2026-06-20 16:47:11,907 24536 INFO nihed odoo.modules.loading: Module bus loaded in 0.20s, 119 queries (+119 other) 
+2026-06-20 16:47:11,907 24536 INFO nihed odoo.modules.loading: Loading module web_tour (8/11) 
+2026-06-20 16:47:11,936 24536 INFO nihed odoo.modules.registry: module web_tour: creating or updating database tables 
+2026-06-20 16:47:11,978 24536 INFO nihed odoo.modules.loading: loading web_tour/security/ir.model.access.csv 
+2026-06-20 16:47:11,991 24536 INFO nihed odoo.modules.loading: loading web_tour/security/ir.rule.csv 
+2026-06-20 16:47:12,002 24536 INFO nihed odoo.modules.loading: loading web_tour/views/tour_views.xml 
+2026-06-20 16:47:12,046 24536 INFO nihed odoo.modules.loading: Module web_tour loaded in 0.14s, 104 queries (+104 other) 
+2026-06-20 16:47:12,046 24536 INFO nihed odoo.modules.loading: Loading module iap (9/11) 
+2026-06-20 16:47:12,082 24536 INFO nihed odoo.modules.registry: module iap: creating or updating database tables 
+2026-06-20 16:47:12,166 24536 INFO nihed odoo.modules.loading: loading iap/security/ir.model.access.csv 
+2026-06-20 16:47:12,178 24536 INFO nihed odoo.modules.loading: loading iap/security/ir_rule.xml 
+2026-06-20 16:47:12,186 24536 INFO nihed odoo.modules.loading: loading iap/views/iap_views.xml 
+2026-06-20 16:47:12,211 24536 INFO nihed odoo.modules.loading: loading iap/views/res_config_settings.xml 
+2026-06-20 16:47:12,237 24536 INFO nihed odoo.modules.loading: Module iap loaded in 0.19s, 151 queries (+151 other) 
+2026-06-20 16:47:12,237 24536 INFO nihed odoo.modules.loading: Loading module web_editor (10/11) 
+2026-06-20 16:47:12,339 24536 INFO nihed odoo.modules.registry: module web_editor: creating or updating database tables 
+2026-06-20 16:47:13,054 24536 INFO nihed odoo.modules.loading: loading web_editor/security/ir.model.access.csv 
+2026-06-20 16:47:13,066 24536 INFO nihed odoo.modules.loading: loading web_editor/data/editor_assets.xml 
+2026-06-20 16:47:13,071 24536 INFO nihed odoo.modules.loading: loading web_editor/views/editor.xml 
+2026-06-20 16:47:13,088 24536 INFO nihed odoo.modules.loading: loading web_editor/views/snippets.xml 
+2026-06-20 16:47:13,148 24536 INFO nihed odoo.modules.loading: Module web_editor loaded in 0.91s, 918 queries (+918 other) 
+2026-06-20 16:47:13,148 24536 INFO nihed odoo.modules.loading: Loading module web_unsplash (11/11) 
+2026-06-20 16:47:13,186 24536 INFO nihed odoo.modules.registry: module web_unsplash: creating or updating database tables 
+2026-06-20 16:47:13,296 24536 INFO nihed odoo.modules.loading: loading web_unsplash/views/res_config_settings_view.xml 
+2026-06-20 16:47:13,329 24536 INFO nihed odoo.modules.loading: Module web_unsplash loaded in 0.18s, 86 queries (+86 other) 
+2026-06-20 16:47:13,329 24536 INFO nihed odoo.modules.loading: 11 modules loaded in 4.10s, 3658 queries (+3658 extra) 
+2026-06-20 16:47:13,665 24536 INFO nihed odoo.modules.loading: Modules loaded. 
+2026-06-20 16:47:13,675 24536 INFO nihed odoo.modules.registry: Registry loaded in 17.143s 
+2026-06-20 16:47:13,676 24536 INFO nihed odoo.service.server: Initiating shutdown 
+2026-06-20 16:47:13,676 24536 INFO nihed odoo.service.server: Hit CTRL-C again or send a second signal to force the shutdown. 
+2026-06-20 16:47:13,678 24536 INFO nihed odoo.sql_db: ConnectionPool(used=0/count=0/max=64): Closed 1 connections  
+INIT_EXIT=0

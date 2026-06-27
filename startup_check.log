@@ -1,0 +1,521 @@
+2026-06-26 13:36:12,557 13016 INFO ? odoo: Odoo version 17.0 
+2026-06-26 13:36:12,557 13016 INFO ? odoo: Using configuration file at C:\Users\Dell\Desktop\Odoo\odoo.conf 
+2026-06-26 13:36:12,557 13016 INFO ? odoo: addons paths: ['C:\\Users\\Dell\\Desktop\\Odoo\\odoo\\odoo\\addons', 'c:\\users\\dell\\appdata\\local\\openerp s.a\\odoo\\addons\\17.0', 'c:\\users\\dell\\desktop\\odoo\\odoo\\addons', 'c:\\users\\dell\\desktop\\odoo\\odoo\\custom_addons', 'c:\\users\\dell\\desktop\\odoo\\odoo\\odoo\\addons'] 
+2026-06-26 13:36:12,557 13016 INFO ? odoo: database: odoo@127.0.0.1:5432 
+2026-06-26 13:36:12,636 13016 INFO ? odoo.addons.base.models.ir_actions_report: You need Wkhtmltopdf to print a pdf version of the reports. 
+2026-06-26 13:36:12,809 13016 INFO ? odoo.service.server: HTTP service (werkzeug) running on AoufNihed:8069 
+2026-06-26 13:36:41,966 13016 INFO ? werkzeug: 127.0.0.1 - - [26/Jun/2026 13:36:41] "GET /web?db=AOUF HTTP/1.1" 302 - 1 0.004 0.038
+2026-06-26 13:37:20,965 13016 INFO ? werkzeug: 127.0.0.1 - - [26/Jun/2026 13:37:20] "GET /web?db=AOUF HTTP/1.1" 302 - 1 0.003 0.045
+2026-06-26 13:37:21,023 13016 INFO ? odoo.modules.loading: loading 1 modules... 
+2026-06-26 13:37:21,039 13016 INFO ? odoo.modules.loading: 1 modules loaded in 0.02s, 0 queries (+0 extra) 
+2026-06-26 13:37:21,047 13016 WARNING ? odoo.modules.module: Missing `license` key in manifest for 'app_one', defaulting to LGPL-3 
+2026-06-26 13:37:21,058 13016 INFO ? odoo.modules.loading: loading 12 modules... 
+2026-06-26 13:37:21,368 13016 INFO ? odoo.modules.loading: 12 modules loaded in 0.31s, 0 queries (+0 extra) 
+2026-06-26 13:37:21,423 13016 INFO ? odoo.modules.loading: Modules loaded. 
+2026-06-26 13:37:21,429 13016 INFO ? odoo.modules.registry: Registry loaded in 0.457s 
+2026-06-26 13:37:21,431 13016 INFO AOUF odoo.addons.base.models.ir_http: Generating routing map for key None 
+2026-06-26 13:37:21,630 13016 WARNING AOUF odoo.modules.module: Missing `license` key in manifest for 'app_one', defaulting to LGPL-3 
+2026-06-26 13:37:22,109 13016 INFO AOUF werkzeug: 127.0.0.1 - - [26/Jun/2026 13:37:22] "GET /web?db=AOUF HTTP/1.1" 200 - 86 0.087 1.052
+2026-06-26 13:37:22,148 13016 INFO AOUF werkzeug: 127.0.0.1 - - [26/Jun/2026 13:37:22] "GET /web/manifest.webmanifest HTTP/1.1" 200 - 7 0.002 0.008
+2026-06-26 13:37:22,624 13016 INFO AOUF werkzeug: 127.0.0.1 - - [26/Jun/2026 13:37:22] "POST /web/action/load HTTP/1.1" 200 - 10 0.028 0.074
+2026-06-26 13:37:22,649 13016 INFO AOUF werkzeug: 127.0.0.1 - - [26/Jun/2026 13:37:22] "GET /web/image?model=res.users&field=avatar_128&id=2 HTTP/1.1" 304 - 15 0.012 0.100
+2026-06-26 13:37:22,661 13016 INFO AOUF werkzeug: 127.0.0.1 - - [26/Jun/2026 13:37:22] "GET /bus/websocket_worker_bundle?v=17.0-3 HTTP/1.1" 304 - 4 0.011 0.109
+2026-06-26 13:37:22,892 13016 INFO AOUF werkzeug: 127.0.0.1 - - [26/Jun/2026 13:37:22] "POST /web/dataset/call_kw/ir.module.module/get_views HTTP/1.1" 200 - 48 0.024 0.083
+2026-06-26 13:37:22,960 13016 INFO AOUF werkzeug: 127.0.0.1 - - [26/Jun/2026 13:37:22] "POST /web/dataset/call_kw/ir.module.module/search_panel_select_range HTTP/1.1" 200 - 1 0.001 0.004
+2026-06-26 13:37:22,978 13016 INFO AOUF werkzeug: 127.0.0.1 - - [26/Jun/2026 13:37:22] "GET /websocket?version=17.0-3 HTTP/1.1" 101 - 1 0.001 0.006
+2026-06-26 13:37:23,270 13016 INFO AOUF werkzeug: 127.0.0.1 - - [26/Jun/2026 13:37:23] "POST /web/dataset/call_kw/ir.module.module/search_panel_select_range HTTP/1.1" 200 - 40 0.031 0.032
+2026-06-26 13:37:23,301 13016 INFO ? odoo.addons.bus.models.bus: Bus.loop listen imbus on db postgres 
+2026-06-26 13:37:23,487 13016 INFO AOUF werkzeug: 127.0.0.1 - - [26/Jun/2026 13:37:23] "POST /web/dataset/call_kw/ir.module.module/web_search_read HTTP/1.1" 200 - 4 0.010 0.268
+2026-06-26 13:37:23,764 13016 INFO AOUF werkzeug: 127.0.0.1 - - [26/Jun/2026 13:37:23] "GET /web/service-worker.js HTTP/1.1" 200 - 1 0.000 0.004
+2026-06-26 13:37:25,698 13016 INFO AOUF werkzeug: 127.0.0.1 - - [26/Jun/2026 13:37:25] "POST /web/action/load HTTP/1.1" 200 - 8 0.002 0.013
+2026-06-26 13:37:25,966 13016 INFO AOUF werkzeug: 127.0.0.1 - - [26/Jun/2026 13:37:25] "POST /web/dataset/call_kw/base.module.update/get_views HTTP/1.1" 200 - 9 0.006 0.012
+2026-06-26 13:37:26,018 13016 INFO AOUF werkzeug: 127.0.0.1 - - [26/Jun/2026 13:37:26] "POST /web/dataset/call_kw/base.module.update/onchange HTTP/1.1" 200 - 2 0.002 0.006
+2026-06-26 13:37:27,307 13016 INFO AOUF werkzeug: 127.0.0.1 - - [26/Jun/2026 13:37:27] "POST /web/dataset/call_kw/base.module.update/web_save HTTP/1.1" 200 - 5 0.005 0.005
+2026-06-26 13:37:27,625 13016 INFO AOUF odoo.addons.base.models.ir_module: ALLOW access to module.update_list on [] to user aouf.nihed@gmail.com #2 via 127.0.0.1 
+2026-06-26 13:37:30,330 13016 INFO AOUF werkzeug: 127.0.0.1 - - [26/Jun/2026 13:37:30] "POST /web/dataset/call_button HTTP/1.1" 200 - 1460 0.663 2.046
+2026-06-26 13:37:57,521 13016 INFO AOUF werkzeug: 127.0.0.1 - - [26/Jun/2026 13:37:57] "POST /web/dataset/call_kw/ir.module.module/search_panel_select_range HTTP/1.1" 200 - 38 0.023 0.019
+2026-06-26 13:37:57,837 13016 INFO AOUF werkzeug: 127.0.0.1 - - [26/Jun/2026 13:37:57] "POST /web/dataset/call_kw/ir.module.module/web_search_read HTTP/1.1" 200 - 3 0.003 0.008
+2026-06-26 13:38:01,191 13016 INFO AOUF odoo.addons.base.models.ir_module: ALLOW access to module.button_immediate_upgrade on ['app_one'] to user aouf.nihed@gmail.com #2 via 127.0.0.1 
+2026-06-26 13:38:01,193 13016 INFO AOUF odoo.addons.base.models.ir_module: ALLOW access to module.button_upgrade on ['app_one'] to user aouf.nihed@gmail.com #2 via 127.0.0.1 
+2026-06-26 13:38:01,193 13016 INFO AOUF odoo.addons.base.models.ir_module: ALLOW access to module.update_list on ['app_one'] to user aouf.nihed@gmail.com #2 via 127.0.0.1 
+2026-06-26 13:38:02,215 13016 INFO AOUF odoo.addons.base.models.ir_module: ALLOW access to module.button_install on [] to user aouf.nihed@gmail.com #2 via 127.0.0.1 
+2026-06-26 13:38:02,244 13016 INFO AOUF odoo.modules.loading: loading 1 modules... 
+2026-06-26 13:38:02,253 13016 INFO AOUF odoo.modules.loading: 1 modules loaded in 0.01s, 0 queries (+0 extra) 
+2026-06-26 13:38:02,290 13016 INFO AOUF odoo.modules.loading: updating modules list 
+2026-06-26 13:38:02,293 13016 INFO AOUF odoo.addons.base.models.ir_module: ALLOW access to module.update_list on [] to user __system__ #1 via 127.0.0.1 
+2026-06-26 13:38:03,248 13016 INFO AOUF odoo.modules.loading: loading 12 modules... 
+2026-06-26 13:38:03,248 13016 INFO AOUF odoo.modules.loading: Loading module app_one (2/12) 
+2026-06-26 13:38:03,333 13016 INFO AOUF odoo.modules.registry: module app_one: creating or updating database tables 
+2026-06-26 13:38:03,528 13016 INFO AOUF odoo.modules.loading: loading app_one/security/ir.model.access.csv 
+2026-06-26 13:38:03,538 13016 INFO AOUF odoo.modules.loading: loading app_one/views/views.xml 
+2026-06-26 13:38:03,542 13016 INFO AOUF odoo.modules.loading: loading app_one/views/templates.xml 
+2026-06-26 13:38:03,552 13016 WARNING AOUF odoo.modules.loading: The models ['app_one.model_a', 'app_one.model_b'] have no access rules in module app_one, consider adding some, like:
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+app_one.access_app_one_model_a,access_app_one_model_a,app_one.model_app_one_model_a,base.group_user,1,0,0,0
+app_one.access_app_one_model_b,access_app_one_model_b,app_one.model_app_one_model_b,base.group_user,1,0,0,0 
+2026-06-26 13:38:03,554 13016 INFO AOUF odoo.modules.loading: Module app_one loaded in 0.31s, 66 queries (+66 other) 
+2026-06-26 13:38:03,559 13016 INFO AOUF odoo.modules.loading: 12 modules loaded in 0.31s, 66 queries (+66 extra) 
+2026-06-26 13:38:03,692 13016 INFO AOUF odoo.modules.loading: Model app_one.app_one is declared but cannot be loaded! (Perhaps a module was partially removed or renamed) 
+2026-06-26 13:38:03,695 13016 INFO AOUF odoo.addons.base.models.ir_model: Deleting 1555@ir.model.fields (app_one.field_app_one_app_one__write_date) 
+2026-06-26 13:38:03,750 13016 INFO AOUF odoo.models.unlink: User #1 deleted ir.model.data records with IDs: [6706] 
+2026-06-26 13:38:03,751 13016 INFO AOUF odoo.models.unlink: User #1 deleted ir.model.fields records with IDs: [1555] 
+2026-06-26 13:38:03,752 13016 INFO AOUF odoo.addons.base.models.ir_model: Deleting 1554@ir.model.fields (app_one.field_app_one_app_one__write_uid) 
+2026-06-26 13:38:03,770 13016 INFO AOUF odoo.models.unlink: User #1 deleted ir.model.data records with IDs: [6705] 
+2026-06-26 13:38:03,771 13016 INFO AOUF odoo.models.unlink: User #1 deleted ir.model.fields records with IDs: [1554] 
+2026-06-26 13:38:03,772 13016 INFO AOUF odoo.addons.base.models.ir_model: Deleting 1553@ir.model.fields (app_one.field_app_one_app_one__create_date) 
+2026-06-26 13:38:03,796 13016 INFO AOUF odoo.models.unlink: User #1 deleted ir.model.data records with IDs: [6704] 
+2026-06-26 13:38:03,796 13016 INFO AOUF odoo.models.unlink: User #1 deleted ir.model.fields records with IDs: [1553] 
+2026-06-26 13:38:03,797 13016 INFO AOUF odoo.addons.base.models.ir_model: Deleting 1552@ir.model.fields (app_one.field_app_one_app_one__create_uid) 
+2026-06-26 13:38:03,818 13016 INFO AOUF odoo.models.unlink: User #1 deleted ir.model.data records with IDs: [6703] 
+2026-06-26 13:38:03,818 13016 INFO AOUF odoo.models.unlink: User #1 deleted ir.model.fields records with IDs: [1552] 
+2026-06-26 13:38:03,819 13016 INFO AOUF odoo.addons.base.models.ir_model: Deleting 1551@ir.model.fields (app_one.field_app_one_app_one__display_name) 
+2026-06-26 13:38:03,839 13016 INFO AOUF odoo.models.unlink: User #1 deleted ir.model.data records with IDs: [6702] 
+2026-06-26 13:38:03,839 13016 INFO AOUF odoo.models.unlink: User #1 deleted ir.model.fields records with IDs: [1551] 
+2026-06-26 13:38:03,841 13016 INFO AOUF odoo.addons.base.models.ir_model: Deleting 1550@ir.model.fields (app_one.field_app_one_app_one__id) 
+2026-06-26 13:38:03,860 13016 INFO AOUF odoo.models.unlink: User #1 deleted ir.model.data records with IDs: [6701] 
+2026-06-26 13:38:03,860 13016 INFO AOUF odoo.models.unlink: User #1 deleted ir.model.fields records with IDs: [1550] 
+2026-06-26 13:38:03,861 13016 INFO AOUF odoo.addons.base.models.ir_model: Deleting 1549@ir.model.fields (app_one.field_app_one_app_one__description) 
+2026-06-26 13:38:03,877 13016 INFO AOUF odoo.models.unlink: User #1 deleted ir.model.data records with IDs: [6700] 
+2026-06-26 13:38:03,878 13016 INFO AOUF odoo.models.unlink: User #1 deleted ir.model.fields records with IDs: [1549] 
+2026-06-26 13:38:03,879 13016 INFO AOUF odoo.addons.base.models.ir_model: Deleting 1548@ir.model.fields (app_one.field_app_one_app_one__value2) 
+2026-06-26 13:38:03,902 13016 INFO AOUF odoo.models.unlink: User #1 deleted ir.model.data records with IDs: [6699] 
+2026-06-26 13:38:03,902 13016 INFO AOUF odoo.models.unlink: User #1 deleted ir.model.fields records with IDs: [1548] 
+2026-06-26 13:38:03,903 13016 INFO AOUF odoo.addons.base.models.ir_model: Deleting 1547@ir.model.fields (app_one.field_app_one_app_one__value) 
+2026-06-26 13:38:03,918 13016 INFO AOUF odoo.models.unlink: User #1 deleted ir.model.data records with IDs: [6698] 
+2026-06-26 13:38:03,918 13016 INFO AOUF odoo.models.unlink: User #1 deleted ir.model.fields records with IDs: [1547] 
+2026-06-26 13:38:03,919 13016 INFO AOUF odoo.addons.base.models.ir_model: Deleting 1546@ir.model.fields (app_one.field_app_one_app_one__name) 
+2026-06-26 13:38:03,933 13016 INFO AOUF odoo.models.unlink: User #1 deleted ir.model.data records with IDs: [6697] 
+2026-06-26 13:38:03,933 13016 INFO AOUF odoo.models.unlink: User #1 deleted ir.model.fields records with IDs: [1546] 
+2026-06-26 13:38:03,934 13016 INFO AOUF odoo.addons.base.models.ir_model: Deleting 138@ir.model (app_one.model_app_one_app_one) 
+2026-06-26 13:38:03,943 13016 INFO AOUF odoo.addons.base.models.ir_model: The model app_one.app_one could not be dropped because it did not exist in the registry. 
+2026-06-26 13:38:03,973 13016 INFO AOUF odoo.models.unlink: User #1 deleted ir.model.data records with IDs: [6696] 
+2026-06-26 13:38:03,974 13016 INFO AOUF odoo.models.unlink: User #1 deleted ir.model records with IDs: [138] 
+2026-06-26 13:38:03,979 13016 INFO AOUF odoo.modules.registry: verifying fields for every extended model 
+2026-06-26 13:38:04,262 13016 INFO AOUF odoo.modules.loading: Modules loaded. 
+2026-06-26 13:38:04,264 13016 INFO AOUF odoo.modules.registry: Registry loaded in 2.032s 
+2026-06-26 13:38:04,264 13016 INFO AOUF odoo.addons.base.models.ir_module: getting next ir.actions.todo() 
+2026-06-26 13:38:04,268 13016 INFO AOUF odoo.modules.registry: Registry changed, signaling through the database 
+2026-06-26 13:38:04,269 13016 INFO AOUF werkzeug: 127.0.0.1 - - [26/Jun/2026 13:38:04] "POST /web/dataset/call_button HTTP/1.1" 200 - 3610 1.602 1.481
+2026-06-26 13:38:04,591 13016 INFO AOUF odoo.addons.base.models.ir_http: Generating routing map for key None 
+2026-06-26 13:38:04,990 13016 INFO AOUF werkzeug: 127.0.0.1 - - [26/Jun/2026 13:38:04] "GET /web HTTP/1.1" 200 - 70 0.031 0.370
+2026-06-26 13:38:05,185 13016 INFO AOUF werkzeug: 127.0.0.1 - - [26/Jun/2026 13:38:05] "GET /web/manifest.webmanifest HTTP/1.1" 200 - 7 0.007 0.154
+2026-06-26 13:38:05,191 13016 INFO AOUF werkzeug: 127.0.0.1 - - [26/Jun/2026 13:38:05] "GET /bus/websocket_worker_bundle?v=17.0-3 HTTP/1.1" 304 - 4 0.001 0.114
+2026-06-26 13:38:05,430 13016 INFO AOUF werkzeug: 127.0.0.1 - - [26/Jun/2026 13:38:05] "POST /web/action/load HTTP/1.1" 200 - 10 0.014 0.017
+2026-06-26 13:38:05,432 13016 INFO AOUF werkzeug: 127.0.0.1 - - [26/Jun/2026 13:38:05] "GET /web/image?model=res.users&field=avatar_128&id=2 HTTP/1.1" 304 - 8 0.015 0.017
+2026-06-26 13:38:05,516 13016 INFO AOUF werkzeug: 127.0.0.1 - - [26/Jun/2026 13:38:05] "GET /websocket?version=17.0-3 HTTP/1.1" 101 - 1 0.001 0.008
+2026-06-26 13:38:05,846 13016 INFO AOUF werkzeug: 127.0.0.1 - - [26/Jun/2026 13:38:05] "POST /web/dataset/call_kw/ir.module.module/get_views HTTP/1.1" 200 - 47 0.023 0.064
+2026-06-26 13:38:06,027 13016 INFO AOUF werkzeug: 127.0.0.1 - - [26/Jun/2026 13:38:06] "POST /web/dataset/call_kw/ir.module.module/search_panel_select_range HTTP/1.1" 200 - 1 0.000 0.006
+2026-06-26 13:38:06,202 13016 INFO AOUF werkzeug: 127.0.0.1 - - [26/Jun/2026 13:38:06] "POST /web/dataset/call_kw/ir.module.module/search_panel_select_range HTTP/1.1" 200 - 41 0.017 0.024
+2026-06-26 13:38:06,234 13016 INFO AOUF werkzeug: 127.0.0.1 - - [26/Jun/2026 13:38:06] "POST /web/dataset/call_kw/ir.module.module/web_search_read HTTP/1.1" 200 - 4 0.009 0.063
+2026-06-26 13:38:06,718 13016 INFO AOUF werkzeug: 127.0.0.1 - - [26/Jun/2026 13:38:06] "GET /web/service-worker.js HTTP/1.1" 200 - 1 0.001 0.002
+2026-06-26 13:39:12,873 13016 INFO AOUF odoo.addons.base.models.ir_cron: Starting job `Base: Auto-vacuum internal data`. 
+2026-06-26 13:39:12,928 13016 INFO AOUF odoo.addons.base.models.ir_attachment: filestore gc 0 checked, 0 removed 
+2026-06-26 13:39:13,028 13016 INFO AOUF odoo.addons.base.models.res_users: GC'd 0 user log entries 
+2026-06-26 13:39:13,081 13016 INFO AOUF odoo.addons.auth_totp.models.auth_totp: GC'd 0 totp devices entries 
+2026-06-26 13:39:13,101 13016 INFO AOUF odoo.models.unlink: User #1 deleted bus.bus records with IDs: [56, 57, 58, 59, 60, 61] 
+2026-06-26 13:39:13,114 13016 INFO AOUF odoo.addons.base.models.ir_cron: Job done: `Base: Auto-vacuum internal data` (0.240s). 
+2026-06-26 13:41:24,779 13016 INFO AOUF werkzeug: 127.0.0.1 - - [26/Jun/2026 13:41:24] "GET /web HTTP/1.1" 200 - 9 0.007 0.020
+2026-06-26 13:41:24,849 13016 INFO AOUF werkzeug: 127.0.0.1 - - [26/Jun/2026 13:41:24] "GET /web/manifest.webmanifest HTTP/1.1" 200 - 5 0.004 0.047
+2026-06-26 13:41:25,023 13016 INFO AOUF werkzeug: 127.0.0.1 - - [26/Jun/2026 13:41:25] "POST /web/action/load HTTP/1.1" 200 - 9 0.003 0.015
+2026-06-26 13:41:25,181 13016 INFO AOUF werkzeug: 127.0.0.1 - - [26/Jun/2026 13:41:25] "GET /web/image?model=res.users&field=avatar_128&id=2 HTTP/1.1" 304 - 8 0.007 0.015
+2026-06-26 13:41:25,201 13016 INFO AOUF werkzeug: 127.0.0.1 - - [26/Jun/2026 13:41:25] "POST /web/dataset/call_kw/ir.module.module/get_views HTTP/1.1" 200 - 2 0.002 0.021
+2026-06-26 13:41:25,354 13016 INFO AOUF werkzeug: 127.0.0.1 - - [26/Jun/2026 13:41:25] "POST /web/dataset/call_kw/ir.module.module/search_panel_select_range HTTP/1.1" 200 - 1 0.001 0.004
+2026-06-26 13:41:25,541 13016 INFO AOUF werkzeug: 127.0.0.1 - - [26/Jun/2026 13:41:25] "GET /bus/websocket_worker_bundle?v=17.0-3 HTTP/1.1" 304 - 3 0.010 0.019
+2026-06-26 13:41:25,570 13016 INFO AOUF werkzeug: 127.0.0.1 - - [26/Jun/2026 13:41:25] "POST /web/dataset/call_kw/ir.module.module/search_panel_select_range HTTP/1.1" 200 - 38 0.025 0.036
+2026-06-26 13:41:25,643 13016 INFO AOUF werkzeug: 127.0.0.1 - - [26/Jun/2026 13:41:25] "POST /web/dataset/call_kw/ir.module.module/web_search_read HTTP/1.1" 200 - 3 0.007 0.125
+2026-06-26 13:41:25,864 13016 INFO AOUF werkzeug: 127.0.0.1 - - [26/Jun/2026 13:41:25] "GET /websocket?version=17.0-3 HTTP/1.1" 101 - 1 0.001 0.010
+2026-06-26 13:41:27,627 13016 INFO AOUF werkzeug: 127.0.0.1 - - [26/Jun/2026 13:41:27] "GET /web/service-worker.js HTTP/1.1" 200 - 1 0.001 0.004
+2026-06-26 13:41:27,906 13016 INFO AOUF werkzeug: 127.0.0.1 - - [26/Jun/2026 13:41:27] "POST /web/action/load HTTP/1.1" 200 - 8 0.002 0.013
+2026-06-26 13:41:28,198 13016 INFO AOUF werkzeug: 127.0.0.1 - - [26/Jun/2026 13:41:28] "POST /web/dataset/call_kw/base.module.update/get_views HTTP/1.1" 200 - 9 0.006 0.020
+2026-06-26 13:41:28,227 13016 INFO AOUF werkzeug: 127.0.0.1 - - [26/Jun/2026 13:41:28] "POST /web/dataset/call_kw/base.module.update/onchange HTTP/1.1" 200 - 2 0.003 0.005
+2026-06-26 13:41:29,569 13016 INFO AOUF werkzeug: 127.0.0.1 - - [26/Jun/2026 13:41:29] "POST /web/dataset/call_kw/base.module.update/web_save HTTP/1.1" 200 - 5 0.003 0.008
+2026-06-26 13:41:29,891 13016 INFO AOUF odoo.addons.base.models.ir_module: ALLOW access to module.update_list on [] to user aouf.nihed@gmail.com #2 via 127.0.0.1 
+2026-06-26 13:41:31,235 13016 INFO AOUF werkzeug: 127.0.0.1 - - [26/Jun/2026 13:41:31] "POST /web/dataset/call_button HTTP/1.1" 200 - 1460 0.684 0.665
+2026-06-26 13:41:33,375 13016 INFO AOUF werkzeug: 127.0.0.1 - - [26/Jun/2026 13:41:33] "POST /web/dataset/call_kw/ir.module.module/search_panel_select_range HTTP/1.1" 200 - 38 0.016 0.034
+2026-06-26 13:41:33,751 13016 INFO AOUF werkzeug: 127.0.0.1 - - [26/Jun/2026 13:41:33] "POST /web/dataset/call_kw/ir.module.module/web_search_read HTTP/1.1" 200 - 4 0.007 0.107
+2026-06-26 13:41:37,116 13016 INFO AOUF werkzeug: 127.0.0.1 - - [26/Jun/2026 13:41:37] "POST /web/dataset/call_kw/ir.module.module/search_panel_select_range HTTP/1.1" 200 - 38 0.021 0.031
+2026-06-26 13:41:37,332 13016 INFO AOUF werkzeug: 127.0.0.1 - - [26/Jun/2026 13:41:37] "POST /web/dataset/call_kw/ir.module.module/web_search_read HTTP/1.1" 200 - 3 0.005 0.007
+2026-06-26 13:41:40,074 13016 INFO AOUF odoo.addons.base.models.ir_module: ALLOW access to module.button_immediate_upgrade on ['app_one'] to user aouf.nihed@gmail.com #2 via 127.0.0.1 
+2026-06-26 13:41:40,075 13016 INFO AOUF odoo.addons.base.models.ir_module: ALLOW access to module.button_upgrade on ['app_one'] to user aouf.nihed@gmail.com #2 via 127.0.0.1 
+2026-06-26 13:41:40,075 13016 INFO AOUF odoo.addons.base.models.ir_module: ALLOW access to module.update_list on ['app_one'] to user aouf.nihed@gmail.com #2 via 127.0.0.1 
+2026-06-26 13:41:41,257 13016 INFO AOUF odoo.addons.base.models.ir_module: ALLOW access to module.button_install on [] to user aouf.nihed@gmail.com #2 via 127.0.0.1 
+2026-06-26 13:41:41,294 13016 INFO AOUF odoo.modules.loading: loading 1 modules... 
+2026-06-26 13:41:41,300 13016 INFO AOUF odoo.modules.loading: 1 modules loaded in 0.01s, 0 queries (+0 extra) 
+2026-06-26 13:41:41,342 13016 INFO AOUF odoo.modules.loading: updating modules list 
+2026-06-26 13:41:41,343 13016 INFO AOUF odoo.addons.base.models.ir_module: ALLOW access to module.update_list on [] to user __system__ #1 via 127.0.0.1 
+2026-06-26 13:41:42,629 13016 INFO AOUF odoo.modules.loading: loading 12 modules... 
+2026-06-26 13:41:42,629 13016 INFO AOUF odoo.modules.loading: Loading module app_one (2/12) 
+2026-06-26 13:41:42,708 13016 INFO AOUF odoo.modules.registry: module app_one: creating or updating database tables 
+2026-06-26 13:41:42,754 13016 INFO AOUF odoo.modules.loading: loading app_one/security/ir.model.access.csv 
+2026-06-26 13:41:42,775 13016 INFO AOUF odoo.models.unlink: User #1 deleted ir.model.data records with IDs: [6707] 
+2026-06-26 13:41:42,800 13016 ERROR AOUF odoo.sql_db: bad query: INSERT INTO "ir_model_access" ("active", "create_date", "create_uid", "group_id", "name", "perm_create", "perm_read", "perm_unlink", "perm_write", "write_date", "write_uid") VALUES (true, '2026-06-26 13:41:41.294095', 1, 1, 'app_one.app_one', true, true, true, true, '2026-06-26 13:41:41.294095', 1) RETURNING "id"
+ERROR: ERREUR:  une valeur NULL viole la contrainte NOT NULL de la colonne « model_id » dans la relation « ir_model_access »
+DETAIL:  La ligne en échec contient (161, null, 1, 1, 1, app_one.app_one, t, t, t, t, t, 2026-06-26 13:41:41.294095, 2026-06-26 13:41:41.294095).
+ 
+2026-06-26 13:41:42,812 13016 INFO AOUF odoo.models.unlink: User #1 deleted ir.model.data records with IDs: [6707] 
+2026-06-26 13:41:42,814 13016 ERROR AOUF odoo.sql_db: bad query: INSERT INTO "ir_model_access" ("active", "create_date", "create_uid", "group_id", "name", "perm_create", "perm_read", "perm_unlink", "perm_write", "write_date", "write_uid") VALUES (true, '2026-06-26 13:41:41.294095', 1, 1, 'app_one.app_one', true, true, true, true, '2026-06-26 13:41:41.294095', 1) RETURNING "id"
+ERROR: ERREUR:  une valeur NULL viole la contrainte NOT NULL de la colonne « model_id » dans la relation « ir_model_access »
+DETAIL:  La ligne en échec contient (162, null, 1, 1, 1, app_one.app_one, t, t, t, t, t, 2026-06-26 13:41:41.294095, 2026-06-26 13:41:41.294095).
+ 
+2026-06-26 13:41:42,847 13016 WARNING AOUF odoo.modules.loading: Transient module states were reset 
+2026-06-26 13:41:42,849 13016 ERROR AOUF odoo.modules.registry: Failed to load registry 
+Traceback (most recent call last):
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\modules\registry.py", line 96, in new
+    odoo.modules.load_modules(registry, force_demo, status, update_module)
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\modules\loading.py", line 481, in load_modules
+    processed_modules += load_marked_modules(env, graph,
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\modules\loading.py", line 366, in load_marked_modules
+    loaded, processed = load_module_graph(
+                        ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\modules\loading.py", line 229, in load_module_graph
+    load_data(env, idref, mode, kind='data', package=package)
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\modules\loading.py", line 73, in load_data
+    tools.convert_file(env, package.name, filename, idref, mode, noupdate, kind)
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\tools\convert.py", line 678, in convert_file
+    convert_csv_import(env, module, pathname, fp.read(), idref, mode, noupdate)
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\tools\convert.py", line 724, in convert_csv_import
+    raise Exception(_('Module loading %s failed: file %s could not be processed:\n %s') % (module, fname, warning_msg))
+Exception: Module loading app_one failed: file app_one\security/ir.model.access.csv could not be processed:
+ No matching record found for external id 'model_app_one_app_one' in field 'Model'
+Missing required value for the field 'Model' (model_id)
+2026-06-26 13:41:42,862 13016 INFO AOUF odoo.modules.loading: loading 1 modules... 
+2026-06-26 13:41:42,876 13016 INFO AOUF odoo.modules.loading: 1 modules loaded in 0.01s, 0 queries (+0 extra) 
+2026-06-26 13:41:42,880 13016 INFO AOUF odoo.modules.loading: loading 12 modules... 
+2026-06-26 13:41:42,897 13016 INFO AOUF odoo.modules.loading: 12 modules loaded in 0.02s, 0 queries (+0 extra) 
+2026-06-26 13:41:42,950 13016 INFO AOUF odoo.modules.loading: Modules loaded. 
+2026-06-26 13:41:42,953 13016 INFO AOUF odoo.modules.registry: Registry loaded in 0.099s 
+2026-06-26 13:41:42,968 13016 ERROR AOUF odoo.http: Exception during request handling. 
+Traceback (most recent call last):
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\http.py", line 2410, in __call__
+    response = request._serve_db()
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\http.py", line 1985, in _serve_db
+    return service_model.retrying(self._serve_ir_http, self.env)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\service\model.py", line 153, in retrying
+    result = func()
+             ^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\http.py", line 2013, in _serve_ir_http
+    response = self.dispatcher.dispatch(rule.endpoint, args)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\http.py", line 2217, in dispatch
+    result = self.request.registry['ir.http']._dispatch(endpoint)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\addons\base\models\ir_http.py", line 221, in _dispatch
+    result = endpoint(**request.params)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\http.py", line 799, in route_wrapper
+    result = endpoint(self, *args, **params_ok)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\users\dell\desktop\odoo\odoo\addons\web\controllers\dataset.py", line 29, in call_button
+    action = self._call_kw(model, method, args, kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\users\dell\desktop\odoo\odoo\addons\web\controllers\dataset.py", line 21, in _call_kw
+    return call_kw(Model, method, args, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\api.py", line 484, in call_kw
+    result = _call_kw_multi(method, model, args, kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\api.py", line 469, in _call_kw_multi
+    result = method(recs, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\venv\Lib\site-packages\decorator.py", line 232, in fun
+    return caller(func, *(extras + args), **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\addons\base\models\ir_module.py", line 77, in check_and_log
+    return method(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\addons\base\models\ir_module.py", line 680, in button_immediate_upgrade
+    return self._button_immediate_function(self.env.registry[self._name].button_upgrade)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\addons\base\models\ir_module.py", line 613, in _button_immediate_function
+    registry = modules.registry.Registry.new(self._cr.dbname, update_module=True)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\venv\Lib\site-packages\decorator.py", line 232, in fun
+    return caller(func, *(extras + args), **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\tools\func.py", line 87, in locked
+    return func(inst, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\modules\registry.py", line 96, in new
+    odoo.modules.load_modules(registry, force_demo, status, update_module)
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\modules\loading.py", line 481, in load_modules
+    processed_modules += load_marked_modules(env, graph,
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\modules\loading.py", line 366, in load_marked_modules
+    loaded, processed = load_module_graph(
+                        ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\modules\loading.py", line 229, in load_module_graph
+    load_data(env, idref, mode, kind='data', package=package)
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\modules\loading.py", line 73, in load_data
+    tools.convert_file(env, package.name, filename, idref, mode, noupdate, kind)
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\tools\convert.py", line 678, in convert_file
+    convert_csv_import(env, module, pathname, fp.read(), idref, mode, noupdate)
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\tools\convert.py", line 724, in convert_csv_import
+    raise Exception(_('Module loading %s failed: file %s could not be processed:\n %s') % (module, fname, warning_msg))
+Exception: Module loading app_one failed: file app_one\security/ir.model.access.csv could not be processed:
+ No matching record found for external id 'model_app_one_app_one' in field 'Model'
+Missing required value for the field 'Model' (model_id)
+2026-06-26 13:41:42,973 13016 INFO AOUF werkzeug: 127.0.0.1 - - [26/Jun/2026 13:41:42] "POST /web/dataset/call_button HTTP/1.1" 200 - 3006 1.429 1.479
+2026-06-26 13:41:50,589 13016 INFO AOUF odoo.addons.base.models.ir_http: Generating routing map for key None 
+2026-06-26 13:41:50,727 13016 INFO AOUF odoo.addons.base.models.ir_module: ALLOW access to module.button_immediate_upgrade on ['app_one'] to user aouf.nihed@gmail.com #2 via 127.0.0.1 
+2026-06-26 13:41:50,728 13016 INFO AOUF odoo.addons.base.models.ir_module: ALLOW access to module.button_upgrade on ['app_one'] to user aouf.nihed@gmail.com #2 via 127.0.0.1 
+2026-06-26 13:41:50,728 13016 INFO AOUF odoo.addons.base.models.ir_module: ALLOW access to module.update_list on ['app_one'] to user aouf.nihed@gmail.com #2 via 127.0.0.1 
+2026-06-26 13:41:51,992 13016 INFO AOUF odoo.addons.base.models.ir_module: ALLOW access to module.button_install on [] to user aouf.nihed@gmail.com #2 via 127.0.0.1 
+2026-06-26 13:41:52,016 13016 INFO AOUF odoo.modules.loading: loading 1 modules... 
+2026-06-26 13:41:52,029 13016 INFO AOUF odoo.modules.loading: 1 modules loaded in 0.01s, 0 queries (+0 extra) 
+2026-06-26 13:41:52,074 13016 INFO AOUF odoo.modules.loading: updating modules list 
+2026-06-26 13:41:52,076 13016 INFO AOUF odoo.addons.base.models.ir_module: ALLOW access to module.update_list on [] to user __system__ #1 via 127.0.0.1 
+2026-06-26 13:41:53,327 13016 INFO AOUF odoo.modules.loading: loading 12 modules... 
+2026-06-26 13:41:53,327 13016 INFO AOUF odoo.modules.loading: Loading module app_one (2/12) 
+2026-06-26 13:41:53,409 13016 INFO AOUF odoo.modules.registry: module app_one: creating or updating database tables 
+2026-06-26 13:41:53,465 13016 INFO AOUF odoo.modules.loading: loading app_one/security/ir.model.access.csv 
+2026-06-26 13:41:53,480 13016 INFO AOUF odoo.models.unlink: User #1 deleted ir.model.data records with IDs: [6707] 
+2026-06-26 13:41:53,483 13016 ERROR AOUF odoo.sql_db: bad query: INSERT INTO "ir_model_access" ("active", "create_date", "create_uid", "group_id", "name", "perm_create", "perm_read", "perm_unlink", "perm_write", "write_date", "write_uid") VALUES (true, '2026-06-26 13:41:52.014924', 1, 1, 'app_one.app_one', true, true, true, true, '2026-06-26 13:41:52.014924', 1) RETURNING "id"
+ERROR: ERREUR:  une valeur NULL viole la contrainte NOT NULL de la colonne « model_id » dans la relation « ir_model_access »
+DETAIL:  La ligne en échec contient (163, null, 1, 1, 1, app_one.app_one, t, t, t, t, t, 2026-06-26 13:41:52.014924, 2026-06-26 13:41:52.014924).
+ 
+2026-06-26 13:41:53,487 13016 INFO AOUF odoo.models.unlink: User #1 deleted ir.model.data records with IDs: [6707] 
+2026-06-26 13:41:53,488 13016 ERROR AOUF odoo.sql_db: bad query: INSERT INTO "ir_model_access" ("active", "create_date", "create_uid", "group_id", "name", "perm_create", "perm_read", "perm_unlink", "perm_write", "write_date", "write_uid") VALUES (true, '2026-06-26 13:41:52.014924', 1, 1, 'app_one.app_one', true, true, true, true, '2026-06-26 13:41:52.014924', 1) RETURNING "id"
+ERROR: ERREUR:  une valeur NULL viole la contrainte NOT NULL de la colonne « model_id » dans la relation « ir_model_access »
+DETAIL:  La ligne en échec contient (164, null, 1, 1, 1, app_one.app_one, t, t, t, t, t, 2026-06-26 13:41:52.014924, 2026-06-26 13:41:52.014924).
+ 
+2026-06-26 13:41:53,515 13016 WARNING AOUF odoo.modules.loading: Transient module states were reset 
+2026-06-26 13:41:53,516 13016 ERROR AOUF odoo.modules.registry: Failed to load registry 
+Traceback (most recent call last):
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\modules\registry.py", line 96, in new
+    odoo.modules.load_modules(registry, force_demo, status, update_module)
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\modules\loading.py", line 481, in load_modules
+    processed_modules += load_marked_modules(env, graph,
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\modules\loading.py", line 366, in load_marked_modules
+    loaded, processed = load_module_graph(
+                        ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\modules\loading.py", line 229, in load_module_graph
+    load_data(env, idref, mode, kind='data', package=package)
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\modules\loading.py", line 73, in load_data
+    tools.convert_file(env, package.name, filename, idref, mode, noupdate, kind)
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\tools\convert.py", line 678, in convert_file
+    convert_csv_import(env, module, pathname, fp.read(), idref, mode, noupdate)
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\tools\convert.py", line 724, in convert_csv_import
+    raise Exception(_('Module loading %s failed: file %s could not be processed:\n %s') % (module, fname, warning_msg))
+Exception: Module loading app_one failed: file app_one\security/ir.model.access.csv could not be processed:
+ No matching record found for external id 'model_app_one_app_one' in field 'Model'
+Missing required value for the field 'Model' (model_id)
+2026-06-26 13:41:53,524 13016 INFO AOUF odoo.modules.loading: loading 1 modules... 
+2026-06-26 13:41:53,540 13016 INFO AOUF odoo.modules.loading: 1 modules loaded in 0.02s, 0 queries (+0 extra) 
+2026-06-26 13:41:53,545 13016 INFO AOUF odoo.modules.loading: loading 12 modules... 
+2026-06-26 13:41:53,564 13016 INFO AOUF odoo.modules.loading: 12 modules loaded in 0.02s, 0 queries (+0 extra) 
+2026-06-26 13:41:53,615 13016 INFO AOUF odoo.modules.loading: Modules loaded. 
+2026-06-26 13:41:53,616 13016 INFO AOUF odoo.modules.registry: Registry loaded in 0.099s 
+2026-06-26 13:41:53,618 13016 ERROR AOUF odoo.http: Exception during request handling. 
+Traceback (most recent call last):
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\http.py", line 2410, in __call__
+    response = request._serve_db()
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\http.py", line 1985, in _serve_db
+    return service_model.retrying(self._serve_ir_http, self.env)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\service\model.py", line 153, in retrying
+    result = func()
+             ^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\http.py", line 2013, in _serve_ir_http
+    response = self.dispatcher.dispatch(rule.endpoint, args)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\http.py", line 2217, in dispatch
+    result = self.request.registry['ir.http']._dispatch(endpoint)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\addons\base\models\ir_http.py", line 221, in _dispatch
+    result = endpoint(**request.params)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\http.py", line 799, in route_wrapper
+    result = endpoint(self, *args, **params_ok)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\users\dell\desktop\odoo\odoo\addons\web\controllers\dataset.py", line 29, in call_button
+    action = self._call_kw(model, method, args, kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\users\dell\desktop\odoo\odoo\addons\web\controllers\dataset.py", line 21, in _call_kw
+    return call_kw(Model, method, args, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\api.py", line 484, in call_kw
+    result = _call_kw_multi(method, model, args, kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\api.py", line 469, in _call_kw_multi
+    result = method(recs, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\venv\Lib\site-packages\decorator.py", line 232, in fun
+    return caller(func, *(extras + args), **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\addons\base\models\ir_module.py", line 77, in check_and_log
+    return method(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\addons\base\models\ir_module.py", line 680, in button_immediate_upgrade
+    return self._button_immediate_function(self.env.registry[self._name].button_upgrade)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\addons\base\models\ir_module.py", line 613, in _button_immediate_function
+    registry = modules.registry.Registry.new(self._cr.dbname, update_module=True)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\venv\Lib\site-packages\decorator.py", line 232, in fun
+    return caller(func, *(extras + args), **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\tools\func.py", line 87, in locked
+    return func(inst, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\modules\registry.py", line 96, in new
+    odoo.modules.load_modules(registry, force_demo, status, update_module)
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\modules\loading.py", line 481, in load_modules
+    processed_modules += load_marked_modules(env, graph,
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\modules\loading.py", line 366, in load_marked_modules
+    loaded, processed = load_module_graph(
+                        ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\modules\loading.py", line 229, in load_module_graph
+    load_data(env, idref, mode, kind='data', package=package)
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\modules\loading.py", line 73, in load_data
+    tools.convert_file(env, package.name, filename, idref, mode, noupdate, kind)
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\tools\convert.py", line 678, in convert_file
+    convert_csv_import(env, module, pathname, fp.read(), idref, mode, noupdate)
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\tools\convert.py", line 724, in convert_csv_import
+    raise Exception(_('Module loading %s failed: file %s could not be processed:\n %s') % (module, fname, warning_msg))
+Exception: Module loading app_one failed: file app_one\security/ir.model.access.csv could not be processed:
+ No matching record found for external id 'model_app_one_app_one' in field 'Model'
+Missing required value for the field 'Model' (model_id)
+2026-06-26 13:41:53,620 13016 INFO AOUF werkzeug: 127.0.0.1 - - [26/Jun/2026 13:41:53] "POST /web/dataset/call_button HTTP/1.1" 200 - 3021 1.376 1.660
+2026-06-26 13:45:57,779 13016 INFO AOUF odoo.addons.base.models.ir_http: Generating routing map for key None 
+2026-06-26 13:45:57,809 13016 INFO AOUF odoo.addons.base.models.ir_module: ALLOW access to module.button_immediate_upgrade on ['app_one'] to user aouf.nihed@gmail.com #2 via 127.0.0.1 
+2026-06-26 13:45:57,810 13016 INFO AOUF odoo.addons.base.models.ir_module: ALLOW access to module.button_upgrade on ['app_one'] to user aouf.nihed@gmail.com #2 via 127.0.0.1 
+2026-06-26 13:45:57,811 13016 INFO AOUF odoo.addons.base.models.ir_module: ALLOW access to module.update_list on ['app_one'] to user aouf.nihed@gmail.com #2 via 127.0.0.1 
+2026-06-26 13:45:58,999 13016 INFO AOUF odoo.addons.base.models.ir_module: ALLOW access to module.button_install on [] to user aouf.nihed@gmail.com #2 via 127.0.0.1 
+2026-06-26 13:45:59,036 13016 INFO AOUF odoo.modules.loading: loading 1 modules... 
+2026-06-26 13:45:59,049 13016 INFO AOUF odoo.modules.loading: 1 modules loaded in 0.01s, 0 queries (+0 extra) 
+2026-06-26 13:45:59,119 13016 INFO AOUF odoo.modules.loading: updating modules list 
+2026-06-26 13:45:59,123 13016 INFO AOUF odoo.addons.base.models.ir_module: ALLOW access to module.update_list on [] to user __system__ #1 via 127.0.0.1 
+2026-06-26 13:46:00,593 13016 INFO AOUF odoo.modules.loading: loading 12 modules... 
+2026-06-26 13:46:00,593 13016 INFO AOUF odoo.modules.loading: Loading module app_one (2/12) 
+2026-06-26 13:46:00,662 13016 INFO AOUF odoo.modules.registry: module app_one: creating or updating database tables 
+2026-06-26 13:46:00,695 13016 INFO AOUF odoo.modules.loading: loading app_one/security/ir.model.access.csv 
+2026-06-26 13:46:00,711 13016 INFO AOUF odoo.models.unlink: User #1 deleted ir.model.data records with IDs: [6707] 
+2026-06-26 13:46:00,714 13016 ERROR AOUF odoo.sql_db: bad query: INSERT INTO "ir_model_access" ("active", "create_date", "create_uid", "group_id", "name", "perm_create", "perm_read", "perm_unlink", "perm_write", "write_date", "write_uid") VALUES (true, '2026-06-26 13:45:59.033444', 1, 1, 'app_one.app_one', true, true, true, true, '2026-06-26 13:45:59.033444', 1) RETURNING "id"
+ERROR: ERREUR:  une valeur NULL viole la contrainte NOT NULL de la colonne « model_id » dans la relation « ir_model_access »
+DETAIL:  La ligne en échec contient (165, null, 1, 1, 1, app_one.app_one, t, t, t, t, t, 2026-06-26 13:45:59.033444, 2026-06-26 13:45:59.033444).
+ 
+2026-06-26 13:46:00,721 13016 INFO AOUF odoo.models.unlink: User #1 deleted ir.model.data records with IDs: [6707] 
+2026-06-26 13:46:00,723 13016 ERROR AOUF odoo.sql_db: bad query: INSERT INTO "ir_model_access" ("active", "create_date", "create_uid", "group_id", "name", "perm_create", "perm_read", "perm_unlink", "perm_write", "write_date", "write_uid") VALUES (true, '2026-06-26 13:45:59.033444', 1, 1, 'app_one.app_one', true, true, true, true, '2026-06-26 13:45:59.033444', 1) RETURNING "id"
+ERROR: ERREUR:  une valeur NULL viole la contrainte NOT NULL de la colonne « model_id » dans la relation « ir_model_access »
+DETAIL:  La ligne en échec contient (166, null, 1, 1, 1, app_one.app_one, t, t, t, t, t, 2026-06-26 13:45:59.033444, 2026-06-26 13:45:59.033444).
+ 
+2026-06-26 13:46:00,766 13016 WARNING AOUF odoo.modules.loading: Transient module states were reset 
+2026-06-26 13:46:00,767 13016 ERROR AOUF odoo.modules.registry: Failed to load registry 
+Traceback (most recent call last):
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\modules\registry.py", line 96, in new
+    odoo.modules.load_modules(registry, force_demo, status, update_module)
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\modules\loading.py", line 481, in load_modules
+    processed_modules += load_marked_modules(env, graph,
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\modules\loading.py", line 366, in load_marked_modules
+    loaded, processed = load_module_graph(
+                        ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\modules\loading.py", line 229, in load_module_graph
+    load_data(env, idref, mode, kind='data', package=package)
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\modules\loading.py", line 73, in load_data
+    tools.convert_file(env, package.name, filename, idref, mode, noupdate, kind)
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\tools\convert.py", line 678, in convert_file
+    convert_csv_import(env, module, pathname, fp.read(), idref, mode, noupdate)
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\tools\convert.py", line 724, in convert_csv_import
+    raise Exception(_('Module loading %s failed: file %s could not be processed:\n %s') % (module, fname, warning_msg))
+Exception: Module loading app_one failed: file app_one\security/ir.model.access.csv could not be processed:
+ No matching record found for external id 'model_app_one_app_one' in field 'Model'
+Missing required value for the field 'Model' (model_id)
+2026-06-26 13:46:00,775 13016 INFO AOUF odoo.modules.loading: loading 1 modules... 
+2026-06-26 13:46:00,788 13016 INFO AOUF odoo.modules.loading: 1 modules loaded in 0.01s, 0 queries (+0 extra) 
+2026-06-26 13:46:00,792 13016 INFO AOUF odoo.modules.loading: loading 12 modules... 
+2026-06-26 13:46:00,809 13016 INFO AOUF odoo.modules.loading: 12 modules loaded in 0.02s, 0 queries (+0 extra) 
+2026-06-26 13:46:00,862 13016 INFO AOUF odoo.modules.loading: Modules loaded. 
+2026-06-26 13:46:00,867 13016 INFO AOUF odoo.modules.registry: Registry loaded in 0.097s 
+2026-06-26 13:46:00,872 13016 ERROR AOUF odoo.http: Exception during request handling. 
+Traceback (most recent call last):
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\http.py", line 2410, in __call__
+    response = request._serve_db()
+               ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\http.py", line 1985, in _serve_db
+    return service_model.retrying(self._serve_ir_http, self.env)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\service\model.py", line 153, in retrying
+    result = func()
+             ^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\http.py", line 2013, in _serve_ir_http
+    response = self.dispatcher.dispatch(rule.endpoint, args)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\http.py", line 2217, in dispatch
+    result = self.request.registry['ir.http']._dispatch(endpoint)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\addons\base\models\ir_http.py", line 221, in _dispatch
+    result = endpoint(**request.params)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\http.py", line 799, in route_wrapper
+    result = endpoint(self, *args, **params_ok)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\users\dell\desktop\odoo\odoo\addons\web\controllers\dataset.py", line 29, in call_button
+    action = self._call_kw(model, method, args, kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "c:\users\dell\desktop\odoo\odoo\addons\web\controllers\dataset.py", line 21, in _call_kw
+    return call_kw(Model, method, args, kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\api.py", line 484, in call_kw
+    result = _call_kw_multi(method, model, args, kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\api.py", line 469, in _call_kw_multi
+    result = method(recs, *args, **kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\venv\Lib\site-packages\decorator.py", line 232, in fun
+    return caller(func, *(extras + args), **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\addons\base\models\ir_module.py", line 77, in check_and_log
+    return method(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\addons\base\models\ir_module.py", line 680, in button_immediate_upgrade
+    return self._button_immediate_function(self.env.registry[self._name].button_upgrade)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\addons\base\models\ir_module.py", line 613, in _button_immediate_function
+    registry = modules.registry.Registry.new(self._cr.dbname, update_module=True)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\venv\Lib\site-packages\decorator.py", line 232, in fun
+    return caller(func, *(extras + args), **kw)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\tools\func.py", line 87, in locked
+    return func(inst, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\modules\registry.py", line 96, in new
+    odoo.modules.load_modules(registry, force_demo, status, update_module)
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\modules\loading.py", line 481, in load_modules
+    processed_modules += load_marked_modules(env, graph,
+                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\modules\loading.py", line 366, in load_marked_modules
+    loaded, processed = load_module_graph(
+                        ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\modules\loading.py", line 229, in load_module_graph
+    load_data(env, idref, mode, kind='data', package=package)
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\modules\loading.py", line 73, in load_data
+    tools.convert_file(env, package.name, filename, idref, mode, noupdate, kind)
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\tools\convert.py", line 678, in convert_file
+    convert_csv_import(env, module, pathname, fp.read(), idref, mode, noupdate)
+  File "C:\Users\Dell\Desktop\Odoo\odoo\odoo\tools\convert.py", line 724, in convert_csv_import
+    raise Exception(_('Module loading %s failed: file %s could not be processed:\n %s') % (module, fname, warning_msg))
+Exception: Module loading app_one failed: file app_one\security/ir.model.access.csv could not be processed:
+ No matching record found for external id 'model_app_one_app_one' in field 'Model'
+Missing required value for the field 'Model' (model_id)
+2026-06-26 13:46:00,877 13016 INFO AOUF werkzeug: 127.0.0.1 - - [26/Jun/2026 13:46:00] "POST /web/dataset/call_button HTTP/1.1" 200 - 3021 1.535 1.565
+2026-06-26 13:57:51,501 13016 INFO ? werkzeug: 127.0.0.1 - - [26/Jun/2026 13:57:51] "GET /web?db=AOUF HTTP/1.1" 302 - 1 0.005 0.033
+2026-06-26 14:46:05,043 13016 INFO AOUF odoo.addons.base.models.ir_http: Generating routing map for key None 
+2026-06-26 14:46:05,121 13016 INFO AOUF werkzeug: 127.0.0.1 - - [26/Jun/2026 14:46:05] "GET /websocket?version=17.0-3 HTTP/1.1" 101 - 6 0.004 0.087
+2026-06-26 15:59:32,675 13016 INFO AOUF werkzeug: 127.0.0.1 - - [26/Jun/2026 15:59:32] "GET /websocket?version=17.0-3 HTTP/1.1" 101 - 1 0.001 0.035
+2026-06-26 20:20:09,103 13016 INFO AOUF odoo.addons.base.models.ir_cron: Starting job `Base: Auto-vacuum internal data`. 
+2026-06-26 20:20:09,222 13016 INFO AOUF odoo.addons.base.models.ir_attachment: filestore gc 0 checked, 0 removed 
+2026-06-26 20:20:09,353 13016 INFO AOUF odoo.addons.base.models.res_users: GC'd 0 user log entries 
+2026-06-26 20:20:09,416 13016 INFO AOUF odoo.models.unlink: User #1 deleted base.module.update records with IDs: [3, 4, 5, 6] 
+2026-06-26 20:20:09,442 13016 INFO AOUF odoo.addons.auth_totp.models.auth_totp: GC'd 0 totp devices entries 
+2026-06-26 20:20:09,460 13016 INFO AOUF odoo.models.unlink: User #1 deleted bus.bus records with IDs: [62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72] 
+2026-06-26 20:20:09,475 13016 INFO AOUF odoo.addons.base.models.ir_cron: Job done: `Base: Auto-vacuum internal data` (0.371s). 
+2026-06-26 20:20:09,486 13016 INFO AOUF odoo.addons.base.models.ir_cron: Starting job `Base: Portal Users Deletion`. 
+2026-06-26 20:20:09,491 13016 INFO AOUF odoo.addons.base.models.ir_cron: Job done: `Base: Portal Users Deletion` (0.006s). 
